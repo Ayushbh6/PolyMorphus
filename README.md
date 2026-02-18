@@ -1,5 +1,4 @@
 # Polymarket research
-GOTCHA!
 
 ## Objective
 Test whether high-implied-probability outcomes (favorites, e.g. `>= 0.90`) are systematically mispriced versus realized outcomes (favorite/longshot bias hypothesis).
